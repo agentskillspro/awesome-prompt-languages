@@ -76,8 +76,9 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Related lists
 
+- [awesome-agent-instructions](https://github.com/agentskillspro/awesome-agent-instructions) - Formats, tools and research for AGENTS.md, CLAUDE.md and other agent instruction files (maintained by the list authors).
 - [awesome-agent-skill-tooling](https://github.com/agentskillspro/awesome-agent-skill-tooling) - Tools for building, checking and distributing Agent Skills (maintained by the list authors).
-- [awesome-llm-testing](https://github.com/agentskillspro/awesome-llm-testing) - Tools for testing prompts, agents and LLM applications (maintained by the list authors).
+- [awesome-llm-testing](https://github.com/goodput-dev/awesome-llm-testing) - Tools for testing LLM applications (maintained by the list authors' affiliates).
 - [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) - Resources, papers and tools for prompt engineering.
 
 ## Disclosure
