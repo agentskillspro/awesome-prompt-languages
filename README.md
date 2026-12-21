@@ -55,6 +55,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [llguidance](https://github.com/guidance-ai/llguidance) - Rust library for fast constrained decoding against context-free grammars and JSON schemas.
 - [LM Format Enforcer](https://github.com/noamgat/lm-format-enforcer) - Library that enforces a JSON schema or regular expression on a language model's output during generation.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Library for structured generation that constrains model output to JSON schemas, regular expressions and grammars.
+- [Outlines Core](https://github.com/dottxt-ai/outlines-core) - Rust core of Outlines that compiles JSON schemas and regular expressions into the index used for structured generation.
 - [XGrammar](https://github.com/mlc-ai/xgrammar) - Engine for fast, portable grammar-constrained generation used by several inference servers.
 
 ## Prompt optimisation
